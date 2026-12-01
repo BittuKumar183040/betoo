@@ -10,25 +10,17 @@
 .game-feature .card-copy{padding:0 5%}.game-feature .card-copy p{margin-bottom:0}
 .cover-2{background:radial-gradient(ellipse at 55% 0%,#276b71 0%,#164956 46%,#102c3a 100%)}
 .ocean-study{position:absolute;inset:0;display:grid;place-items:center;background-image:radial-gradient(#c2fff040 1px,transparent 1.5px);background-size:29px 29px}
-.jelly{height:94%;width:90%;max-width:390px;overflow:hidden;filter:drop-shadow(0 0 8px #64dfc33d)}
-.swimmer,.dot-trail{fill:none;stroke-linecap:round;stroke-width:3;stroke:#aaf4db}
-.dot-trail{stroke:white;stroke-dasharray:.1 7}
-.swimmer{transition:transform .6s cubic-bezier(.46,.05,.76,.53),opacity .58s ease-in}
-.swimmer.departed{transform:translateY(115px);opacity:0}
-.sample-button{position:absolute;bottom:12px;left:12px;display:flex;align-items:center;gap:8px;background:#112f38;color:#edfff9;border:1px solid #75a9a4;border-radius:4px;padding:8px 12px;font:500 .78rem var(--mono)}
-.sample-button:hover,.sample-button:focus-visible{background:#22585d}
+.jelly{object-fit:contain;height:94%;width:90%;max-width:390px;overflow:hidden;filter:drop-shadow(0 0 8px #64dfc33d)}
 @media(prefers-reduced-motion:no-preference){
   .cards article{animation:card-enter .42s ease-out both}
   .cards article:nth-child(2){animation-delay:65ms}
-  .wordmark img,.button svg,.header-cta svg,.filters button,.sample-button{transition:transform .25s ease,background-color .2s}
+  .wordmark img,.button svg,.header-cta svg,.filters button{transition:transform .25s ease,background-color .2s}
   a:hover>.wordmark img,a:focus-visible>.wordmark img{transform:rotate(30deg)}
   .button:hover svg,.header-cta:hover svg{transform:rotate(-9deg)}
-  .filters button:active,.sample-button:active{transform:scale(.96)}
+  .filters button:active{transform:scale(.96)}
   .product-link{position:relative}
   .product-link::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
   .product-link:is(:hover,:focus-visible)::after{transform:scaleX(1)}
-  .ocean-study:hover .jelly{animation:drift 3s ease-in-out 1}
 }
 @keyframes card-enter{from{opacity:.4;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
-@keyframes drift{50%{transform:translateY(-5px) rotate(-2deg)}}
 @media(max-width:760px){.game-feature{display:block;padding-top:0}.game-feature .card-copy{padding:17px 0 0}.filters{flex-wrap:wrap}}

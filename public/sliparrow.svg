@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200">
+  <defs><marker id="tip" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="3" markerHeight="3" orient="auto"><path d="M1 1 6 4 1 7" fill="none" stroke="#aaf4db" stroke-width="1.7" stroke-linejoin="round"/></marker></defs>
+  <g fill="none" stroke="#aaf4db" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)">
+    <path d="M64 95 C65 54 96 29 126 32 S179 63 178 94"/>
+    <path d="M76 89 C82 55 111 37 135 46 S162 68 167 84"/>
+    <path d="M88 87 Q105 53 128 57 Q145 58 153 78"/>
+    <path d="M66 100 Q79 111 90 99 T113 99 T137 98 T160 96 L172 98"/>
+    <path d="M91 107 C76 121 100 128 91 141 S72 157 81 171"/>
+    <path d="M134 107 C149 123 123 135 136 152 S149 166 142 176"/>
+    <path d="M153 103 C166 115 147 126 158 139 S174 153 165 163"/>
+  </g>
+  <path d="M108 110 C121 126 97 130 108 149 S123 166 115 183" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-dasharray=".1 7"/>
+</svg>

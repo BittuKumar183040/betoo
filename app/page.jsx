@@ -2,7 +2,6 @@
 import {useEffect,useRef,useState} from 'react';
 import dynamic from 'next/dynamic';
 import gsap from 'gsap';
-import SlipArrow from './SlipArrow';
 import {Waves,Box,Gamepad2,Grid2X2,Layers,Menu,ScanLine,Sparkle,X} from 'lucide-react';
 const Scene=dynamic(()=>import('./Scene'),{ssr:false});
 const products=[
@@ -29,7 +28,7 @@ export default function Home(){
  <div className="discipline"><div className="shell"><span><Box/>3D visualization</span><Sparkle/><span><ScanLine/>Dynamic QR</span><Sparkle/><span><Gamepad2/>Puzzle games</span></div></div>
  <section id="products" className="products shell"><p className="kicker"><i/> THE PRODUCT INDEX</p><div className="section-head"><h2>Selected work<span>.</span></h2><div className="filters" aria-label="Filter projects">{['All products','3D','QR','Games'].map(f=><button key={f} aria-pressed={filter===f} onClick={()=>setFilter(f)}>{f}</button>)}</div></div>
  <div className="cards">{products.map((p,i)=>(filter==='All products'||filter===p.filter)&&<article key={p.name} className={p.filter==='Games'?'game-feature':''}>
- <div className={'cover cover-'+i}><span className="cover-tag"><p.Icon size={14}/>{p.kind}</span>{p.filter==='3D'?<Scene/>:p.filter==='Games'?<SlipArrow/>:<div className="qr-art"><span className="qr-sheet"><img src="/ganesh-qr.svg" alt="Scan to open GaneshQR"/><b>GaneshQR</b></span></div>}</div>
+ <div className={'cover cover-'+i}><span className="cover-tag"><p.Icon size={14}/>{p.kind}</span>{p.filter==='3D'?<Scene/>:p.filter==='Games'?<div className="ocean-study"><img className="jelly" src="/sliparrow.svg" alt="A jellyfish formed from winding mint arrows and a white dotted trail" loading="lazy"/></div>:<div className="qr-art"><span className="qr-sheet"><img src="/ganesh-qr.svg" alt="Scan to open GaneshQR"/><b>GaneshQR</b></span></div>}</div>
  <div className="card-copy"><h3>{p.name}</h3><p>{p.copy}</p>{p.host && <a className="product-link" href={'https://'+p.host} target="_blank" rel="noreferrer">Open {p.name}</a>}</div></article>)}</div></section>
  <section id="about" className="about"><div className="shell about-inner"><div><p className="kicker"><i/> ABOUT BETOO</p><h2>Behind the<br/>studio<span>.</span></h2></div><div><p className="about-lead">I build the products you see here.</p><p>Betoo is where I bring that work together. With Bexyzo, I’m exploring how people work with 3D on the web. With GaneshQR, I’m interested in what happens after a QR code goes to print. SlipArrow turns my interest in shape and movement into a puzzle you can play.</p><a className="text-link" href="#products">Browse my work</a></div></div></section>
  <footer className="shell"><a href="#top" aria-label="Betoo home"><Wordmark/></a><span>Independent product studio</span><a href="#top">Back to top</a></footer></main>
